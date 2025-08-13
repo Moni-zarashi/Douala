@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_26b0b44be3262e4d987d77e434c0f3df {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_26b0b44be3262e4d987d77e434c0f3df" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_26b0b44be3262e4d987d77e434c0f3df = L.map(
+                "map_26b0b44be3262e4d987d77e434c0f3df",
+                {
+                    center: [5.5, 11.5],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e02275ac45b7e32525540a69e3863955 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+            var marker_7c9a7ffc3bd57b05bd2c3e0890bcc284 = L.marker(
+                [4.034, 9.703],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_a626ff370e98b2612626d5866863d53f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8388e765d1b594dc443c690d793927d9 = $(`<div id="html_8388e765d1b594dc443c690d793927d9" style="width: 100.0%; height: 100.0%;"><b>Bâton de manioc</b><br>リトラル - Marché des chèvres, Douala<br>(4.0340, 9.7030)</div>`)[0];
+            popup_a626ff370e98b2612626d5866863d53f.setContent(html_8388e765d1b594dc443c690d793927d9);
+        
+
+        marker_7c9a7ffc3bd57b05bd2c3e0890bcc284.bindPopup(popup_a626ff370e98b2612626d5866863d53f)
+        ;
+
+        
+    
+    
+            marker_7c9a7ffc3bd57b05bd2c3e0890bcc284.bindTooltip(
+                `<div>
+                     Bâton de manioc
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_153cb7b3c800375de3f5e482fec51f67 = L.marker(
+                [5.7311, 10.908],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_3061b710081fd3bc86d2d974fd2d10b2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3ee4af2a72c0bca4250f5b045ff03b15 = $(`<div id="html_3ee4af2a72c0bca4250f5b045ff03b15" style="width: 100.0%; height: 100.0%;"><b>Couscous</b><br>西部 - Foubam<br>(5.7311, 10.9080)</div>`)[0];
+            popup_3061b710081fd3bc86d2d974fd2d10b2.setContent(html_3ee4af2a72c0bca4250f5b045ff03b15);
+        
+
+        marker_153cb7b3c800375de3f5e482fec51f67.bindPopup(popup_3061b710081fd3bc86d2d974fd2d10b2)
+        ;
+
+        
+    
+    
+            marker_153cb7b3c800375de3f5e482fec51f67.bindTooltip(
+                `<div>
+                     Couscous
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d7c64fbcaf339182b165bf4ec863f171 = L.marker(
+                [5.9631, 10.1591],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_f31a9cae74ca546ca9ad6367b7d7b8c1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2652d32d236f3ce0b79a4d77d6c752b8 = $(`<div id="html_2652d32d236f3ce0b79a4d77d6c752b8" style="width: 100.0%; height: 100.0%;"><b>Gari</b><br>北西 - Bamenda<br>(5.9631, 10.1591)</div>`)[0];
+            popup_f31a9cae74ca546ca9ad6367b7d7b8c1.setContent(html_2652d32d236f3ce0b79a4d77d6c752b8);
+        
+
+        marker_d7c64fbcaf339182b165bf4ec863f171.bindPopup(popup_f31a9cae74ca546ca9ad6367b7d7b8c1)
+        ;
+
+        
+    
+    
+            marker_d7c64fbcaf339182b165bf4ec863f171.bindTooltip(
+                `<div>
+                     Gari
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_86930d2fb5c2bb07937f9a8e2b9b0895 = L.marker(
+                [6.1, 10.4667],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_a0bdb036d7e646b50139c234d8a851c1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_85485c8b3b3558d1ae278bbd62a76a3e = $(`<div id="html_85485c8b3b3558d1ae278bbd62a76a3e" style="width: 100.0%; height: 100.0%;"><b>Gari</b><br>北西 - Babissi<br>(6.1000, 10.4667)</div>`)[0];
+            popup_a0bdb036d7e646b50139c234d8a851c1.setContent(html_85485c8b3b3558d1ae278bbd62a76a3e);
+        
+
+        marker_86930d2fb5c2bb07937f9a8e2b9b0895.bindPopup(popup_a0bdb036d7e646b50139c234d8a851c1)
+        ;
+
+        
+    
+    
+            marker_86930d2fb5c2bb07937f9a8e2b9b0895.bindTooltip(
+                `<div>
+                     Gari
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_179c619d08c64d175edb9260dd669b3d = L.marker(
+                [6.458, 11.2924],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_b259dc2537b76e9eba98bdb892d5df6e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_563ab35d8976a0bc7ea44cf3f58a0f2f = $(`<div id="html_563ab35d8976a0bc7ea44cf3f58a0f2f" style="width: 100.0%; height: 100.0%;"><b>Gari</b><br>アダマワ・北西 - Bankim<br>(6.4580, 11.2924)</div>`)[0];
+            popup_b259dc2537b76e9eba98bdb892d5df6e.setContent(html_563ab35d8976a0bc7ea44cf3f58a0f2f);
+        
+
+        marker_179c619d08c64d175edb9260dd669b3d.bindPopup(popup_b259dc2537b76e9eba98bdb892d5df6e)
+        ;
+
+        
+    
+    
+            marker_179c619d08c64d175edb9260dd669b3d.bindTooltip(
+                `<div>
+                     Gari
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f8b9a1b0a1766ca97e4d211337fc7755 = L.marker(
+                [6.01, 10.34],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_459b377c87ee43215ee4b3ced265f24b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_39d6c975b210e4eb153de4631a5d3e98 = $(`<div id="html_39d6c975b210e4eb153de4631a5d3e98" style="width: 100.0%; height: 100.0%;"><b>Gari</b><br>アダマワ・北西 - Babesi<br>(6.0100, 10.3400)</div>`)[0];
+            popup_459b377c87ee43215ee4b3ced265f24b.setContent(html_39d6c975b210e4eb153de4631a5d3e98);
+        
+
+        marker_f8b9a1b0a1766ca97e4d211337fc7755.bindPopup(popup_459b377c87ee43215ee4b3ced265f24b)
+        ;
+
+        
+    
+    
+            marker_f8b9a1b0a1766ca97e4d211337fc7755.bindTooltip(
+                `<div>
+                     Gari
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_16123f267e0ecd84a02ccefcfa5af6d0 = L.marker(
+                [3.58, 13.65],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_c5e744fe77f91706adbc9d9e1203aff2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e40e58dfbaf979d6c400803f7725fa51 = $(`<div id="html_e40e58dfbaf979d6c400803f7725fa51" style="width: 100.0%; height: 100.0%;"><b>Tubercule</b><br>東部 - Bongo<br>(3.5800, 13.6500)</div>`)[0];
+            popup_c5e744fe77f91706adbc9d9e1203aff2.setContent(html_e40e58dfbaf979d6c400803f7725fa51);
+        
+
+        marker_16123f267e0ecd84a02ccefcfa5af6d0.bindPopup(popup_c5e744fe77f91706adbc9d9e1203aff2)
+        ;
+
+        
+    
+    
+            marker_16123f267e0ecd84a02ccefcfa5af6d0.bindTooltip(
+                `<div>
+                     Tubercule
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d5ffba815dc9a7d3f204961b928fa0ae = L.marker(
+                [4.034, 9.703],
+                {}
+            ).addTo(map_26b0b44be3262e4d987d77e434c0f3df);
+        
+    
+        var popup_223ac51ec999ea2611448fec46b71d23 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a6fe88daf4047b39d8dec925dc567425 = $(`<div id="html_a6fe88daf4047b39d8dec925dc567425" style="width: 100.0%; height: 100.0%;"><b>Water fufu</b><br>リトラル - Marché des chèvres, Douala<br>(4.0340, 9.7030)</div>`)[0];
+            popup_223ac51ec999ea2611448fec46b71d23.setContent(html_a6fe88daf4047b39d8dec925dc567425);
+        
+
+        marker_d5ffba815dc9a7d3f204961b928fa0ae.bindPopup(popup_223ac51ec999ea2611448fec46b71d23)
+        ;
+
+        
+    
+    
+            marker_d5ffba815dc9a7d3f204961b928fa0ae.bindTooltip(
+                `<div>
+                     Water fufu
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
